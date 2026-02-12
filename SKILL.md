@@ -1,11 +1,9 @@
 ---
 name: okr-cascade-alignment
-description: Create aligned OKR cascades from company to team to individual level,
-  ensuring vertical and horizontal alignment following John Doerr's methodology from
-  *Measure What Matters*.
+description: Create aligned OKR cascades from company to team to individual level, ensuring vertical and horizontal alignment following John Doerr's methodology from *Measure What Matters*.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - okr-cascade-alignment
